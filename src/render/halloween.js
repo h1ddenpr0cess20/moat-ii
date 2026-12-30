@@ -1,6 +1,6 @@
 import { Mesher } from 'madness-engine/mesher';
-import { PALETTE } from 'madness-engine/buildings/common';
-import { green as villageGreen } from 'madness-engine/buildings/civic';
+import { PALETTE } from 'madness-classics/buildings/common';
+import { green as villageGreen } from 'madness-classics/buildings/civic';
 import { hash2 } from '../rng.js';
 
 /**

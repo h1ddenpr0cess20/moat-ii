@@ -1,4 +1,4 @@
-import horror from 'madness-engine/moods/horror';
+import horror from 'madness-classics/moods/horror';
 import { hash2, smoothstep } from '../rng.js';
 import { WEEKS_PER_YEAR } from '../config.js';
 import { colorLeaves } from './materials.js';

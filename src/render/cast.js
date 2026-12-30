@@ -1,13 +1,13 @@
-import zombie from 'madness-engine/characters/zombie';
-import skeleton from 'madness-engine/characters/skeleton';
-import count from 'madness-engine/characters/count';
-import cultist from 'madness-engine/characters/cultist';
-import wraith from 'madness-engine/characters/wraith';
-import wolf from 'madness-engine/characters/wolf';
-import goblin from 'madness-engine/characters/goblin';
-import bat from 'madness-engine/characters/bat';
-import crow from 'madness-engine/characters/crow';
-import { CAT_DEFS } from 'madness-engine/characters/cat';
+import zombie from 'madness-classics/characters/zombie';
+import skeleton from 'madness-classics/characters/skeleton';
+import count from 'madness-classics/characters/count';
+import cultist from 'madness-classics/characters/cultist';
+import wraith from 'madness-classics/characters/wraith';
+import wolf from 'madness-classics/characters/wolf';
+import goblin from 'madness-classics/characters/goblin';
+import bat from 'madness-classics/characters/bat';
+import crow from 'madness-classics/characters/crow';
+import { CAT_DEFS } from 'madness-classics/characters/cat';
 
 /** The black cat is the engine's cat in its black coat; it is sized to the board below, by its length. */
 const blackcat = CAT_DEFS['cat-black'];
